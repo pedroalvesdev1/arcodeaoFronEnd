@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<html>
+
+<head>
+    <!-- Diz qual "alfabeto" o site vai usar. -->
+    <meta charset="UTF-8">
+    <!-- Faz o site se adaptar ao tamanho da tela. -->
+    <meta name="viewport" content="width=device-width, initial-scale = 1.0">
+    <!-- Um recado especial para o navegador Internet Explorer (aquele antigo). -->
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <!-- Esse faz o contrário: manda o site rodar como se fosse o Internet Explorer 7 (bem antigo). -->
+    <meta http-equiv="X-UA-Compatible" content="ie=7">
+    <!-- É um resumão do site. -->
+    <meta name="description" content="Esse site mostra os 'arcodeão de informações', ">
+    <!-- Uma lista de palavras-chave para ajudar o Google a entender sobre o que é o site. -->
+    <meta name="keywords" content="expanção, html, css">
+    <!-- Diz quem criou o site. -->
+    <meta name="author" content="Pedro Alves">
+    <!-- Um recado para os robôs do Google. -->
+    <meta name="robots" content="index, follow">
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Arcodeão de informações</title>
+</head>
+
+<body>
+
+    <ul id="arcodeao">
+        <li>
+            <label for="first">O que é HTML? <span>&#x3e;</span></label>
+            <input type="radio" name="arcodeao" id="first" checked />
+            <div class="content">
+                <p>
+                    HTML (HyperText Markup Language) é a linguagem padrão usada para estruturar conteúdo na web — ela
+                    define títulos, parágrafos, imagens, links e a organização geral de uma página. Combinado a CSS e
+                    JavaScript, o HTML possibilita criar sites completos, acessíveis e interativos.
+                </p>
+            </div>
+        </li>
+
+        <li>
+            <label for="second">O que é CSS? <span>&#x3e;</span></label>
+            <input type="radio" name="arcodeao" id="second" />
+            <div class="content">
+                <p>
+                    CSS (Cascading Style Sheets) é a linguagem usada para definir o estilo e a aparência das páginas
+                    web, controlando cores, fontes, tamanhos, espaçamentos e posicionamento dos elementos criados com
+                    HTML. Ele permite separar o conteúdo da forma, garantindo páginas mais organizadas, responsivas e
+                    visualmente atraentes.
+
+                </p>
+            </div>
+        </li>
+
+        <li>
+            <label for="third">O que é JavaScript? <span>&#x3e;</span></label>
+            <input type="radio" name="arcodeao" id="third" />
+            <div class="content">
+                <p>
+                    JavaScript é uma linguagem de programação utilizada para adicionar interatividade e dinamismo às
+                    páginas web, permitindo criar desde animações simples até funcionalidades complexas, como validação
+                    de formulários, menus interativos e sistemas completos no navegador. É uma das principais
+                    tecnologias da web, junto com HTML e CSS.
+                </p>
+            </div>
+        </li>
+
+        <li>
+            <label for="fourth">O que é React? <span>&#x3e;</span></label>
+            <input type="radio" name="arcodeao" id="fourth" />
+            <div class="content">
+                <p>
+                    React é uma biblioteca JavaScript desenvolvida pelo Facebook que facilita a criação de interfaces de usuário de forma rápida e eficiente. Ele utiliza componentes reutilizáveis e um sistema de atualização inteligente (Virtual DOM), permitindo construir aplicações web dinâmicas, escaláveis e com melhor desempenho.
+                </p>
+            </div>
+        </li>
+
+        <li>
+            <label for="fifth">O que é Node.js? <span>&#x3e;</span></label>
+            <input type="radio" name="arcodeao" id="fifth" />
+            <div class="content">
+                <p>
+                   Node.js é um ambiente de execução que permite rodar código JavaScript fora do navegador, usando o motor V8 do Google. Ele é muito utilizado para criar servidores, APIs e aplicações em tempo real, pois oferece alta performance, escalabilidade e suporte a programação assíncrona.
+                </p>
+            </div>
+        </li>
+    </ul>
+</body>
+
+</html>
